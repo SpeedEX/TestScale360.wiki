@@ -9,11 +9,11 @@ Show list of all available tasks
   `GET`
   
 
-*  **URL Params**
+*  **URL Parameters**
 
    Not required
 
-* **Data Params**
+* **Body Parameters**
 
    Not required
 
