@@ -8,13 +8,14 @@ Show list of all available tasks
   
   `GET`
   
+
 *  **URL Params**
 
-  Not required
+   Not required
 
 * **Data Params**
 
-  Not required
+   Not required
 
 * **Success Response:**
 
