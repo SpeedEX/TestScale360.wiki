@@ -20,18 +20,19 @@ Show list of all available tasks
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** ```json
-[
-    {
-        "id": 1,
-        "title": "Example Pending",
-        "body": "Body example",
-        "status": "Pending"
-    },
-    {
-        "id": 2,
-        "title": "Example Done",
-        "body": "Body example",
-        "status": "Done"
-    }
-]```
+    **Content:** 
+   ```json
+   [
+       {
+           "id": 1,
+           "title": "Example Pending",
+           "body": "Body example",
+           "status": "Pending"
+       },
+       {
+           "id": 2,
+           "title": "Example Done",
+           "body": "Body example",
+           "status": "Done"
+       }
+   ]
