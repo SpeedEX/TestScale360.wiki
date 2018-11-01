@@ -8,11 +8,11 @@ Delete specific task by task id
   
   `DELETE`
   
-*  **URL Params**
+*  **URL Parameters**
 
    Not Required
 
-* **Data Params**
+* **Body Parameters**
 
    Not Required
   
