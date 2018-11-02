@@ -16,5 +16,7 @@ On remote machine
 * run command `docker pull speedex/todo-360-app:0.1`
 * run command `docker run -p 9000:9000 --rm todo-360-app:0.1`
 
+<br>
+<br>
 
 The endpoint url is http://localhost:9000
